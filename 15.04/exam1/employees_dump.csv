@@ -1,0 +1,17 @@
+Фамилия,Имя,Отдел,Должность
+Иванов,Иван,Dev,Backend Developer
+Смирнова,Анна,QA,Middle QA Engineer
+Петров,Петр,Managers,Project Manager
+Сидоров,Алексей,Dev,Unity 3D Developer
+,,,
+Васильев,Василий,QA,Automation QA
+Кузнецова,Елена,Dev,C# Developer
+Попов,Дмитрий,Managers,Scrum Master
+# Внимание: у следующего сотрудника не указан отдел (ошибка выгрузки)
+Морозов,Игорь,,Trainee
+Волкова,Мария,QA,QA Lead
+Новиков,Павел,Dev,System Architect
+Романова,Екатерина,Dev,C# Developer
+Лебедев,Сергей,QA,Junior QA
+Зайцева,Ольга,Managers,Product Owner
+Козлов,Михаил,Dev,Frontend Developer

@@ -1,0 +1,18 @@
+=== ПРИЧИНА ПАДЕНИЯ СЕРВЕРА ===
+
+Сервер упал из-за необработанного исключения UnauthorizedAccessException при попытке записи файла отчёта QA.
+
+Процесс (WorkerProcess) не имел прав на запись в директорию:
+/var/log/nova_app/qa_reports/
+
+После падения одного потока сервер перешёл в состояние 503 Service Unavailable и остановился.
+
+=== ВАРИАНТЫ РЕШЕНИЯ (на уровне ОС) ===
+
+1. Изменить владельца папки на пользователя, от которого запущен веб-сервер (например, www-data или appuser):
+   sudo chown -R www-data:www-data /var/log/nova_app/qa_reports/
+   sudo chmod 755 /var/log/nova_app/qa_reports/
+
+2. Выдать права на запись для группы, в которой состоит процесс:
+   sudo chmod 775 /var/log/nova_app/qa_reports/
+   sudo setfacl -m u:www-data:rwx /var/log/nova_app/qa_reports/

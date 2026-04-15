@@ -1,0 +1,35 @@
+[2026-04-14 09:00:01] [INFO] System - Starting application server "Nova WebServices" v2.1.0...
+[2026-04-14 09:00:02] [INFO] Network - Binding to 127.0.0.1:8080
+[2026-04-14 09:00:03] [INFO] Database - Connection to DB established successfully.
+[2026-04-14 09:00:05] [INFO] System - Server is ready to accept connections.
+[2026-04-14 09:15:10] [HTTP] GET /api/v1/healthcheck - 200 OK (2ms)
+[2026-04-14 09:16:22] [HTTP] GET /api/v1/users - 200 OK (45ms)
+[2026-04-14 09:18:05] [HTTP] POST /api/v1/auth/login - 200 OK (112ms)
+[2026-04-14 09:19:30] [HTTP] GET /api/v1/dashboard - 200 OK (38ms)
+[2026-04-14 09:25:41] [HTTP] GET /api/v1/healthcheck - 200 OK (2ms)
+[2026-04-14 09:30:12] [HTTP] POST /api/v1/data/sync - 200 OK (310ms)
+[2026-04-14 09:35:55] [HTTP] GET /api/v1/users/profile - 200 OK (41ms)
+[2026-04-14 09:40:10] [HTTP] GET /api/v1/healthcheck - 200 OK (3ms)
+[2026-04-14 09:42:15] [HTTP] POST /api/v1/auth/login - 200 OK (108ms)
+[2026-04-14 09:45:20] [HTTP] GET /api/v1/dashboard - 200 OK (36ms)
+[2026-04-14 09:50:05] [HTTP] GET /api/v1/healthcheck - 200 OK (2ms)
+[2026-04-14 09:55:33] [HTTP] GET /api/v1/users/settings - 200 OK (40ms)
+[2026-04-14 10:00:10] [HTTP] GET /api/v1/healthcheck - 200 OK (2ms)
+[2026-04-14 10:05:45] [HTTP] POST /api/v1/data/upload - 200 OK (420ms)
+[2026-04-14 10:10:22] [HTTP] GET /api/v1/dashboard - 200 OK (37ms)
+[2026-04-14 10:15:10] [HTTP] GET /api/v1/healthcheck - 200 OK (3ms)
+[2026-04-14 10:20:05] [INFO] QA_Service - Test suite initialized by user: anna.smirnova
+[2026-04-14 10:20:06] [INFO] QA_Service - Running automated integration tests...
+[2026-04-14 10:20:45] [HTTP] GET /api/v1/healthcheck - 200 OK (2ms)
+[2026-04-14 10:21:12] [INFO] QA_Service - Tests completed. Preparing test report generation.
+[2026-04-14 10:21:13] [HTTP] POST /api/v1/qa/generate_report - 500 Internal Server Error (15ms)
+[2026-04-14 10:21:13] [ERROR] System - CRITICAL FAILURE DURING REPORT GENERATION
+[2026-04-14 10:21:13] [ERROR] Exception: System.UnauthorizedAccessException: Access to the path '/var/log/nova_app/qa_reports/report_latest.pdf' is denied.
+   at System.IO.FileStream.ValidateFileHandle(SafeFileHandle fileHandle)
+   at System.IO.FileStream.CreateFileOpenHandle(FileMode mode, FileShare share, FileOptions options)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   at WebServices.Modules.QAReportEngine.SaveReportToDisk(ReportData data, String path)
+[2026-04-14 10:21:14] [WARN] WorkerProcess - Worker thread 4 crashed unexpectedly.
+[2026-04-14 10:21:15] [HTTP] GET /api/v1/healthcheck - 503 Service Unavailable
+[2026-04-14 10:21:20] [HTTP] POST /api/v1/auth/login - 503 Service Unavailable
+[2026-04-14 10:21:25] [FATAL] System - Application pool stopped due to unhandled exceptions. Server offline.
